@@ -1,0 +1,5 @@
+{
+  "accuracy": 0.7333,
+  "mean_latency_ms": 293.3,
+  "p95_latency_ms": 1429.7
+}

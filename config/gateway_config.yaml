@@ -1,0 +1,8 @@
+thresholds:
+  block: 0.60
+  mask: 0.35
+
+weights:
+  pii: 0.3
+
+semantic_model_path: "data/semantic_model.pkl"
